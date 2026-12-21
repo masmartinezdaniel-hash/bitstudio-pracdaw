@@ -1,0 +1,19 @@
+# Entornos y dependencias
+node_modules/
+vendor/
+
+# Variables y secretos
+.env
+.env.*
+!.env.example
+
+# Archivos generados
+dist/
+build/
+coverage/
+
+# IDE y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
